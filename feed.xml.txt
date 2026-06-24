@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-06-24T12:00:00+03:00">
+  <shop>
+    <name>Контракт Чистоты</name>
+    <company>ИП Гусев Евгений Александрович</company>
+    <url>https://контракт-чистоты.рф</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Химчистка мебели</category>
+      <category id="2">Химчистка ковровых покрытий</category>
+      <category id="3">Химчистка штор</category>
+      <category id="4">Размывка полов</category>
+      <category id="5">Комплексная химчистка</category>
+    </categories>
+    <offers>
+      <offer id="mebel" type="service" available="true">
+        <url>https://контракт-чистоты.рф/#pricing</url>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <name>Химчистка мягкой мебели для бизнеса</name>
+        <description>Выездная химчистка диванов, кресел, стульев для ресторанов, отелей, офисов и других коммерческих объектов. Удаляем до 99% пятен и запахов (жир, вино, табак). Работаем ночью без остановки заведения. Договор, материальная ответственность, ЭДО за 1-2 дня. Бесплатный выезд и тест-обработка. Цена от 400 ₽/ед., минимальный заказ 5000 ₽.</description>
+        <vendor>Контракт Чистоты</vendor>
+        <model>Химчистка мебели</model>
+        <param name="Тип услуги">Химчистка</param>
+        <param name="Особенности">Ночной выезд без наценки, тест-обработка, гарантия на результат</param>
+      </offer>
+      <offer id="kovry" type="service" available="true">
+        <url>https://контракт-чистоты.рф/#pricing</url>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <name>Химчистка ковровых покрытий и ковролина</name>
+        <description>Глубокая экстракторная чистка ковров и ковролина для отелей, коридоров, переговорных. Удаление пылевых клещей, аллергенов, бактерий (99,9%). Швейцарское оборудование Cleanfix, энзимные средства без запаха. Мебель готова к использованию через 3-6 часов. Договор, акт, ЭДО. Цена от 400 ₽/м².</description>
+        <vendor>Контракт Чистоты</vendor>
+        <model>Химчистка ковров</model>
+        <param name="Тип услуги">Химчистка</param>
+        <param name="Особенности">Ночной выезд, удаление запахов, гипоаллергенные средства</param>
+      </offer>
+      <offer id="shtory" type="service" available="true">
+        <url>https://контракт-чистоты.рф/#pricing</url>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <name>Химчистка штор для отелей и ресторанов</name>
+        <description>Профессиональная чистка штор без снятия с карнизов (или со снятием). Бережная обработка деликатных тканей, удаление запахов табака и кухни. Работаем ночью, не мешая гостям. Документы для бухгалтерии, ЭДО. Цена от 350 ₽/м².</description>
+        <vendor>Контракт Чистоты</vendor>
+        <model>Химчистка штор</model>
+        <param name="Тип услуги">Химчистка</param>
+      </offer>
+      <offer id="poly" type="service" available="true">
+        <url>https://контракт-чистоты.рф/#pricing</url>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <name>Размывка полов (плитка, ламинат, паркет)</name>
+        <description>Глубокая размывка напольных покрытий с профессиональными средствами. Удаление въевшейся грязи, жира, следов обуви. Подходит для ресторанов, холлов, зон ожидания. Работаем ночью, с договором и гарантией. Цена от 350 ₽/м².</description>
+        <vendor>Контракт Чистоты</vendor>
+        <model>Размывка пола</model>
+        <param name="Тип услуги">Клининг</param>
+      </offer>
+      <offer id="podkluch" type="service" available="true">
+        <url>https://контракт-чистоты.рф/#pricing</url>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <name>Комплексная химчистка «Под ключ»</name>
+        <description>Химчистка мебели + глубокая чистка ковров + размывка пола + мойка окон. Скидка до 15% от разовых цен. Идеально для подготовки к сезону. Выезд ночью, без остановки бизнеса. Договор, материальная ответственность, ЭДО. Минимальная стоимость 5000 ₽, точная цена после бесплатного осмотра.</description>
+        <vendor>Контракт Чистоты</vendor>
+        <model>Комплекс</model>
+        <param name="Тип услуги">Химчистка + клининг</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
